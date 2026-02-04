@@ -76,4 +76,4 @@ Remove unwanted characters from text:
 #### Option 2: Build from Source
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/TextCaseConverter.git
+   git clone https://github.com/denis-grossman/JustInCase.git
